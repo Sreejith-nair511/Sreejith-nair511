@@ -13,15 +13,14 @@
 Information Science and Engineering, Cambridge Institute of Technology, Bengaluru · CGPA 9.53/10<br>
 🛰️ <b>Open to a 4+ month technical internship from January 2027</b>
 
-<h3>Explore my code</h3>
+<h3>Featured projects</h3>
 
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://github.com/Sreejith-nair511/HORROR_ANALOG_SITE"><b>Horror analog site</b></a><br><sub>View repository</sub></td>
-<td align="center" width="33%"><a href="https://github.com/Sreejith-nair511/TRELLISCustom"><b>TRELLIS custom</b></a><br><sub>View repository</sub></td>
-<td align="center" width="33%"><a href="https://github.com/Sreejith-nair511/Jss_hacker"><b>JSS hacker</b></a><br><sub>View repository</sub></td>
-</tr>
-</table>
+<a href="https://github.com/Sreejith-nair511/Niyam--Regulatory-Intelligence-System-for-CDSCO"><img width="49%" src="./cards/niyam.svg" alt="Niyam: Regulatory intelligence system for CDSCO"></a>
+<a href="https://github.com/Sreejith-nair511/autonomous-drone-landing-system-FINAL-PHASE-"><img width="49%" src="./cards/drone.svg" alt="Autonomous drone landing: IR beacon tracking on Raspberry Pi 5 Landing commands are dry-run only"></a>
+<a href="https://github.com/Sreejith-nair511/Echo-Music-A52S-OPT-"><img width="49%" src="./cards/echo.svg" alt="Echo Music, A52s build: My fork of an Android music streaming client"></a>
+<a href="https://github.com/Sreejith-nair511/DraStic_DS-DSI-Emul-Learning-"><img width="49%" src="./cards/drastic.svg" alt="DraStic DS emulator study: A fork I use to learn how a DS/DSi emulator app works"></a>
+
+
 
 <img alt="Tech stack" src="https://skillicons.dev/icons?i=python,cpp,java,ts,kotlin,fastapi,flask,nodejs,nextjs,react,postgres,redis,docker,kubernetes,aws,azure,terraform,jenkins,opencv,tensorflow,linux,ros&perline=11">
 
