@@ -10,8 +10,8 @@
 
 ### Building backends, ML systems and autonomous drones
 
-Information Science and Engineering, Cambridge Institute of Technology, Bengaluru · CGPA 9.53/10<br>
-🛰️ <b>Open to a 4+ month technical internship from January 2027</b>
+Information Science and Engineering, Bengaluru · 
+
 
 <h3>Featured projects</h3>
 
